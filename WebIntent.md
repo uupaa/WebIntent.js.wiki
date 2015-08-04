@@ -12,10 +12,12 @@ WebIntent オブジェクトを [GLOBAL 名前空間以下に直接配置](https
 
 WebIntent.build(packageName:PackageNameString, url:URLString, action:ActionString = "android.intent.action.VIEW"):WebIntentURLString は、インテント用の URL を生成し返します。
 
-packageName には、Google Play で利用できるパッケージ名を指定します。多くの場合は "com.example.app" のような形式になります。  
-url にはリダイレクト先のアプリで開きたい(開き直したい)ページのURLを指定します。  
+- packageName には、Google Play で利用できるパッケージ名を指定します
+  - "com.example.app" のような形式になります
+- url にはリダイレクト先のアプリで開きたい(開き直したい)ページの URL を指定します
+  - 現在のページを Chrome で開き直すには url に `location.href` を指定します
 
-より詳細を知りたい方は、[Android Intents with Chrome](https://developer.chrome.com/multidevice/android/intents) を参考にしてください。
+詳細を知りたい方は、[Android Intents with Chrome](https://developer.chrome.com/multidevice/android/intents) を参照してください。
 
 ### WebIntent.redirect
 
