@@ -5,7 +5,12 @@ WebIntent.js は、**Android Browser** で開いたページを、他のアプ�
 > Android 4.x 〜 4.3 まで使われていた AOSP Stock Browser
 > Android 4.4 で廃止されるまで Android 端末にプリインストールされていた WebKit ベースのブラウザ
 
-WebIntent.js を使うと、Android Browser の不具合回避や、Android Browser では実現できない機能を提供するために、Chrome for Android や、特定の App を開くといった流れを実装できます。
+WebIntent.js を使うと、Android Browser にまつわる問題の多くを回避できるようになります
+
+- Android Browser で開かれてしまったページを Chrome for Android にリダイレクトし、機能不足やレンダリングの不具合を回避する
+- Android Browser では実現できない機能を提供するために、より適した App で開き直す
+
+といった流れを実装できます。
 
 
 # Use case
