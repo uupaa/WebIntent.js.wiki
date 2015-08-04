@@ -1,4 +1,4 @@
-WebIntent.js は、**Android Browser** で開いたページを、Chrome for Android で開き直したり、特定の App にリダイレクトする機能を提供します。
+WebIntent.js は、**Android Browser** で開いたページを、他のアプリにリダイレクトする機能を提供します。
 
 > Android Browser:
 >
