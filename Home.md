@@ -2,6 +2,9 @@ WebIntent.js は、Android Browser (Android 4.x 〜 4.3 まで使われていた
 
 WebIntent.js を使うと、Android Browser の不具合回避や、Android Browser では実現できない機能を提供するために、Chrome for Android や、特定の App を開くといった流れを実装できます。
 
+
+# Use case
+
 Google Play.app のトップページを開きます。
 
 ```js
@@ -33,6 +36,17 @@ var intentURL = WebIntent.build("com.android.chrome", location.href);
 
 WebIntent.redirect( intentURL );
 ```
+
+Action を指定します。
+
+```js
+// # Repen the current page in Chrome for Android.
+var action = "android.intent.action.VIEW";
+var intentURL = WebIntent.build("com.android.chrome", location.href, action);
+
+WebIntent.redirect( intentURL );
+```
+
 
 # Redirect flow
 
