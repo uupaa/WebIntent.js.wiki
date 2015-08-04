@@ -19,9 +19,6 @@ WebIntent.build(packageName:PackageNameString, url:URLString, action:ActionStrin
 
 詳細を知りたい方は、[Android Intents with Chrome](https://developer.chrome.com/multidevice/android/intents) を参照してください。
 
-### WebIntent.redirect
-
-WebIntent.redirect(intentURL:WebIntentURLString):void は、intentURL でリダイレクトを行います。
 
 ```js
     // # Open the page of Caniuse.com in Chrome for Android.
@@ -32,3 +29,6 @@ WebIntent.redirect(intentURL:WebIntentURLString):void は、intentURL でリダ�
     WebIntent.redirect( intentURL );
 ```
  
+### WebIntent.redirect
+
+WebIntent.redirect(intentURL:WebIntentURLString):void は、intentURL でリダイレクトを行います。
