@@ -1,3 +1,3 @@
-[Home](./Home)
+[Spec](./Home)
 
-- [API](./WebIntent)
+- [API Spec](./WebIntent)
